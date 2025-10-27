@@ -1,0 +1,1 @@
+Để chạy project, cô và các bạn hãy vào scr-app-main.java

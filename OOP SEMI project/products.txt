@@ -1,0 +1,10 @@
+ANIME,1,One Piece - Vua Hải Tặc,120000,9,One Piece,N/A
+ANIME,2,Naruto Bộ 6 nhân vật,250000,5,Naruto,N/A
+ANIME,3,Mô hình Luffy Gear 5,800000,7,One Piece,Luffy
+HERO,4,Mô hình Batman 1/10,950000,4,Batman,DC
+MODEL,5,Mô hình xe Ferrari 488,980000,3,1:18,Ferrari
+HERO,6,Lego Người Nhện,600000,4,Spider-Man,Marvel
+MODEL,7,Mô hình máy bay,500000,3,1:200,Boeing
+ANIME,8,Mô hình Gundam EXTRA,337000,1,Gundam,N/A
+ANIME,9,Mô hình Blind box,245000,4,N/A,N/A
+MODEL,10,Mô hình xe điều khiển,980000,2,1:12,N/A
